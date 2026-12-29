@@ -9,3 +9,22 @@ Thumbs.db
 # Artefak lokal
 *.log
 tmp/
+
+# Secret / kredensial — repo ini publik, jangan pernah tercommit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*
+*secret*
+
+# Dump data
+*.sql
+*.sql.gz
+*.dump
+*.bak

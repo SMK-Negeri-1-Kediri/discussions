@@ -2,22 +2,31 @@
 
 Repo ini adalah ruang diskusi komunitas GitHub organisasi
 [SMK Negeri 1 Kediri](https://github.com/SMK-Negeri-1-Kediri). Diskusinya
-berlangsung di tab **Discussions** repo ini, bukan di file-file repo.
+berlangsung di tab
+[Discussions](https://github.com/SMK-Negeri-1-Kediri/discussions/discussions)
+repo ini, bukan di file-file repo.
 
 Situs resmi sekolah: https://smkn1kediri.sch.id/
 
 ## Status
 
-Repo dibuat 12 September 2024 dan fitur Discussions aktif, tetapi sampai
-audit 29 Desember 2026 belum ada diskusi, issue, atau pull request yang
-dibuka. Apakah ruang ini akan diaktifkan dengan diskusi sambutan, atau
-diarsipkan, adalah keputusan pengelola organisasi — lihat issue audit
-terkait di repo ini. README ini tidak mengklaim ruang ini sudah aktif
-dipakai.
+Repo dibuat 12 September 2024 dan fitur Discussions aktif. Per pemeriksaan
+29 Desember 2026 belum ada diskusi komunitas yang dibuka; issue yang ada
+berasal dari audit tata kelola repo, bukan aktivitas diskusi. Apakah ruang
+ini akan diaktifkan dengan diskusi sambutan, atau diarsipkan, adalah
+keputusan pengelola organisasi — lihat
+[issue repo ini](https://github.com/SMK-Negeri-1-Kediri/discussions/issues).
+README ini tidak mengklaim ruang ini sudah aktif dipakai.
 
 ## Cara berdiskusi
 
-1. Buka tab **Discussions**, lalu pilih kategori yang paling sesuai:
+Membaca diskusi bersifat publik dan tidak perlu akun; menulis diskusi atau
+komentar memerlukan akun GitHub.
+
+1. Cari dulu di
+   [Discussions](https://github.com/SMK-Negeri-1-Kediri/discussions/discussions)
+   apakah topik yang sama sudah dibahas, agar tidak duplikat.
+2. Buka diskusi baru dan pilih kategori yang paling sesuai:
    - **Announcements** — pengumuman pengelola.
    - **Q&A** — pertanyaan yang mengharapkan jawaban terpilih.
    - **Ideas** — usulan.
@@ -26,20 +35,29 @@ dipakai.
    - **Show and tell** — memamerkan karya.
    Nama kategori di atas masih nama bawaan GitHub; penyesuaian bahasa dan
    pilihan kategori menunggu keputusan pengelola.
-2. Tulis judul yang spesifik dan isi yang jelas: konteks, yang sudah
-   dicoba, dan hasil yang diharapkan.
-3. Untuk masalah pada repo ini sendiri (dokumen salah, tautan mati),
-   gunakan **Issues** dengan template yang tersedia dan sertakan bukti.
+3. Satu diskusi untuk satu topik. Tulis judul yang spesifik dan isi yang
+   jelas: konteks, yang sudah dicoba, dan hasil yang diharapkan. Template
+   diskusi (bila muncul) membantu mengisi bagian-bagian itu.
+4. Di Q&A, penanya menandai jawaban yang menyelesaikan masalah sebagai
+   jawaban terpilih, dan memperbarui topik bila masalahnya sudah selesai.
+5. Untuk masalah pada repo ini sendiri (dokumen salah, tautan mati),
+   gunakan [Issues](https://github.com/SMK-Negeri-1-Kediri/discussions/issues)
+   dengan template yang tersedia dan sertakan bukti. Pertanyaan umum
+   tempatnya di Discussions, bukan Issues.
 
 ## Aturan dasar
 
 - Repo dan diskusinya **publik**. Jangan posting data pribadi: nomor
-  telepon, alamat rumah, NIS/NISN, kata sandi, foto dokumen, atau data
-  pribadi orang lain.
+  telepon, alamat rumah, NIS/NISN, kata sandi, foto dokumen, foto/video
+  wajah atau lokasi siswa, nilai/catatan disiplin, data kesehatan, atau
+  data pribadi orang lain. Minta izin subjeknya sebelum memposting foto
+  atau karya orang lain.
 - Laporan sensitif jangan dibuka di diskusi/issue publik; sampaikan lewat
-  kanal resmi sekolah di https://smkn1kediri.sch.id/.
-- Dilarang perundungan, spam, dan tautan berbahaya. Aturan lengkap ada di
-  [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+  kanal resmi sekolah di https://smkn1kediri.sch.id/ — lihat juga
+  [`SECURITY.md`](SECURITY.md) dan [`SUPPORT.md`](SUPPORT.md).
+- Dilarang perundungan, spam, konten seksual/eksploitasi anak, ajakan
+  memindahkan percakapan dengan anak ke chat pribadi, dan tautan
+  berbahaya. Aturan lengkap ada di [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 - Panduan berkontribusi dokumen ada di [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Lisensi

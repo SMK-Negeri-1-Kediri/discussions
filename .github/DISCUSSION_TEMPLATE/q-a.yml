@@ -1,0 +1,29 @@
+title: "Tanya: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ruang ini **publik**. Jangan posting data pribadi (telepon, alamat,
+        NIS/NISN, kata sandi, foto/lokasi siswa, data orang lain). Laporan
+        sensitif lewat kanal resmi sekolah https://smkn1kediri.sch.id/.
+        Cari dulu topik yang sama agar tidak duplikat.
+  - type: textarea
+    id: konteks
+    attributes:
+      label: Pertanyaan
+      description: Konteks secukupnya agar orang lain bisa menjawab; jangan cantumkan data pribadi.
+    validations:
+      required: true
+  - type: textarea
+    id: sudah-dicoba
+    attributes:
+      label: Yang sudah dicoba / diketahui
+      description: Langkah atau sumber yang sudah kamu periksa, beserta hasilnya.
+    validations:
+      required: false
+  - type: textarea
+    id: hasil-diharapkan
+    attributes:
+      label: Hasil yang diharapkan
+    validations:
+      required: true

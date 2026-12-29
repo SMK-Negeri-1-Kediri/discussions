@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Diskusi komunitas
+    url: https://github.com/SMK-Negeri-1-Kediri/discussions/discussions
+    about: Pertanyaan dan diskusi umum tempatnya di Discussions, bukan Issues.
+  - name: Laporan sensitif / keamanan
+    url: https://smkn1kediri.sch.id/
+    about: Data pribadi terposting, perundungan, atau dugaan pelanggaran jangan dibuka di issue publik; sampaikan lewat kanal resmi sekolah.

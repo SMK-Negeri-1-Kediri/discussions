@@ -1,25 +1,33 @@
 ---
 name: Usulan fitur
 about: Usulan perbaikan ruang diskusi/dokumen
-title: "Usulan fitur"
-labels: ""
+title: "[Usulan] "
+labels: enhancement
 assignees: ""
 ---
 
 > Peringatan: repo ini publik. Jangan cantumkan data pribadi (telepon,
-> alamat, NIS/NISN, kata sandi, data orang lain). Laporan sensitif lewat
-> kanal resmi sekolah https://smkn1kediri.sch.id/.
+> alamat, NIS/NISN, kata sandi, foto/lokasi siswa, data orang lain).
+> Bukti tangkapan layar wajib disamarkan dulu. Laporan sensitif lewat
+> kanal resmi sekolah https://smkn1kediri.sch.id/ (lihat SECURITY.md).
 
-## Ringkasan
+## Masalah / kebutuhan
+
+Siapa yang terbantu dan masalah apa yang diselesaikan usulan ini.
 
 
 ## Bukti (wajib)
 
-Path file + nomor baris, kutipan isi/output, tautan diskusi/issue terkait,
-atau langkah reproduksi yang bisa dicek ulang.
+Contoh kejadian, tautan diskusi/issue terkait, atau kutipan dokumen yang
+menunjukkan kebutuhan ini nyata.
 
 
-## Dampak
+## Usulan
+
+Perubahan yang diusulkan, sekonkret mungkin.
 
 
-## Usulan perbaikan
+## Alternatif yang dipertimbangkan
+
+
+## Dampak / risiko

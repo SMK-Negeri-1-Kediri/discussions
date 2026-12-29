@@ -10,13 +10,20 @@ dependensi, atau perintah build/test aplikasi di repo ini.
 ## Struktur
 
 - `README.md` — tujuan, status, cara berdiskusi, aturan dasar, lisensi.
-- `CODE_OF_CONDUCT.md` — aturan perilaku dan privasi peserta diskusi.
+- `CODE_OF_CONDUCT.md` — aturan perilaku, safeguarding, dan privasi peserta.
+- `SECURITY.md` — cakupan keamanan, jalur laporan, prosedur data terlanjur bocor.
+- `SUPPORT.md` — kanal pertanyaan, issue, dan laporan sensitif.
 - `CONTRIBUTING.md` — cara mengusulkan perubahan dokumen.
-- `.github/ISSUE_TEMPLATE/` — template bug, fitur, dan audit; semuanya
-  mewajibkan bukti dan memperingatkan soal data pribadi.
-- `.woodpecker.yaml` — CI Woodpecker (ci.dijoki.in): memeriksa dokumen
-  wajib ada dan tidak kosong. GitHub Actions sengaja nonaktif; jangan
-  membuat `.github/workflows/`.
+- `.github/ISSUE_TEMPLATE/` — template bug, fitur, dan audit + `config.yml`
+  (blank issue mati, contact link ke Discussions dan situs sekolah);
+  semuanya mewajibkan bukti dan memperingatkan soal data pribadi.
+- `.github/DISCUSSION_TEMPLATE/` — form diskusi per slug kategori saat ini
+  (q-a, general, ideas); bila slug kategori diganti pengelola, nama file
+  ini wajib mengikuti slug baru.
+- `scripts/check-docs.sh` — pemeriksaan dokumen yang sama untuk lokal dan CI:
+  `sh scripts/check-docs.sh`.
+- `.woodpecker.yaml` — CI Woodpecker (ci.dijoki.in) menjalankan script di
+  atas. GitHub Actions sengaja nonaktif; jangan membuat `.github/workflows/`.
 
 ## Aturan kerja
 
@@ -29,7 +36,7 @@ dependensi, atau perintah build/test aplikasi di repo ini.
   tetap milik penulisnya. Jangan mengganti lisensi tanpa keputusan
   pemilik organisasi.
 - Perubahan dokumen lewat commit/PR kecil yang jelas; sebutkan file yang
-  diubah dan bukti pemeriksaannya (hasil CI Woodpecker).
+  diubah dan bukti pemeriksaannya (hasil `scripts/check-docs.sh` / CI).
 - Keputusan produk/komunitas (kategori diskusi, moderator, arsip repo,
-  branch protection) adalah keputusan pengelola organisasi: tulis sebagai
-  issue saran, jangan diterapkan sepihak.
+  branch protection, Wiki/Projects) adalah keputusan pengelola
+  organisasi: tulis sebagai issue saran, jangan diterapkan sepihak.
