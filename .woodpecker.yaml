@@ -1,6 +1,15 @@
 steps:
-  - name: smoke
+  - name: check-docs
     image: alpine:3.20
     commands:
-      - echo "local CI smoke ok"
+      - |
+        fail=0
+        for f in README.md LICENSE AGENTS.md CONTRIBUTING.md CODE_OF_CONDUCT.md .gitignore .github/ISSUE_TEMPLATE/bug.md .github/ISSUE_TEMPLATE/fitur.md .github/ISSUE_TEMPLATE/audit.md; do
+          if [ ! -s "$f" ]; then echo "MISSING/EMPTY: $f"; fail=1; fi
+        done
+        grep -q "SMK Negeri 1 Kediri" README.md || { echo "README tanpa identitas sekolah"; fail=1; }
+        grep -q "MIT License" LICENSE || { echo "LICENSE bukan MIT"; fail=1; }
+        if [ -d .github/workflows ]; then echo "GitHub Actions workflow ditemukan; CI repo ini Woodpecker saja"; fail=1; fi
+        exit $fail
+      - echo "check-docs ok"
       - ls -la
