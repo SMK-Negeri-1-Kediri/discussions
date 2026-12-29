@@ -3,6 +3,6 @@ when:
 
 steps:
   - name: check-docs
-    image: alpine:3.20
+    image: alpine:3.25
     commands:
       - sh scripts/check-docs.sh
