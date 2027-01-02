@@ -1,0 +1,23 @@
+title: "Pamer karya: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ruang ini **publik**. Jangan posting data pribadi (telepon, alamat,
+        NIS/NISN, kata sandi, foto/lokasi siswa, data orang lain). Karya
+        atau foto orang lain hanya dengan izin subjek/pemiliknya. Laporan
+        sensitif lewat kanal resmi sekolah https://smkn1kediri.sch.id/.
+  - type: textarea
+    id: karya
+    attributes:
+      label: Karya yang dipamerkan
+      description: Tautan atau penjelasan karya, dan izin bila karya/foto bukan milikmu sendiri.
+    validations:
+      required: true
+  - type: textarea
+    id: cerita
+    attributes:
+      label: Cerita di balik karya
+      description: Proses, yang dipelajari, dan umpan balik yang diharapkan.
+    validations:
+      required: false

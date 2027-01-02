@@ -18,10 +18,12 @@ dependensi, atau perintah build/test aplikasi di repo ini.
   (blank issue mati, contact link ke Discussions dan situs sekolah);
   semuanya mewajibkan bukti dan memperingatkan soal data pribadi.
 - `.github/DISCUSSION_TEMPLATE/` — form diskusi per slug kategori saat ini
-  (q-a, general, ideas); bila slug kategori diganti pengelola, nama file
+  (q-a, general, ideas, show-and-tell); bila slug kategori diganti pengelola, nama file
   ini wajib mengikuti slug baru.
 - `scripts/check-docs.sh` — pemeriksaan dokumen yang sama untuk lokal dan CI:
-  `sh scripts/check-docs.sh`.
+  `sh scripts/check-docs.sh`. `scripts/check-links.sh` cek hidup tautan
+  eksternal (jaringan, bukan gerbang). `docs/peninjauan-ci.md` dan
+  `docs/runbook-moderasi.md` (usulan, belum disahkan) untuk pengelola.
 - `.woodpecker.yaml` — CI Woodpecker (ci.dijoki.in) menjalankan script di
   atas. GitHub Actions sengaja nonaktif; jangan membuat `.github/workflows/`.
 

@@ -41,6 +41,7 @@ yang ikut bocor, dan sampaikan ke pengelola.
 
 Siapa moderator resminya, jalur pelaporan khusus, kerahasiaan identitas
 pelapor, tangga sanksi, jalur banding, dan tenggat tanggap moderasi
-belum ditetapkan pengelola — keputusan itu dicatat di issue audit
-terkait. Sementara itu, laporkan konten bermasalah lewat fitur report
+belum ditetapkan pengelola — usulannya ada di
+`docs/runbook-moderasi.md` (belum disahkan) dan keputusan itu dicatat
+di issue audit terkait. Sementara itu, laporkan konten bermasalah lewat fitur report
 GitHub dan kanal resmi sekolah di atas.

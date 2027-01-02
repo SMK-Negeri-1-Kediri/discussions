@@ -11,7 +11,7 @@ Situs resmi sekolah: https://smkn1kediri.sch.id/
 ## Status
 
 Repo dibuat 12 September 2024 dan fitur Discussions aktif. Per pemeriksaan
-29 Desember 2026 belum ada diskusi komunitas yang dibuka; issue yang ada
+2 Januari 2027 belum ada diskusi komunitas yang dibuka (total diskusi 0); issue yang ada
 berasal dari audit tata kelola repo, bukan aktivitas diskusi. Apakah ruang
 ini akan diaktifkan dengan diskusi sambutan, atau diarsipkan, adalah
 keputusan pengelola organisasi — lihat
@@ -26,15 +26,24 @@ komentar memerlukan akun GitHub.
 1. Cari dulu di
    [Discussions](https://github.com/SMK-Negeri-1-Kediri/discussions/discussions)
    apakah topik yang sama sudah dibahas, agar tidak duplikat.
-2. Buka diskusi baru dan pilih kategori yang paling sesuai:
-   - **Announcements** — pengumuman pengelola.
-   - **Q&A** — pertanyaan yang mengharapkan jawaban terpilih.
-   - **Ideas** — usulan.
-   - **General** — diskusi umum lain.
-   - **Polls** — jajak pendapat.
-   - **Show and tell** — memamerkan karya.
-   Nama kategori di atas masih nama bawaan GitHub; penyesuaian bahasa dan
-   pilihan kategori menunggu keputusan pengelola.
+2. Buka diskusi baru dan pilih kategori yang paling sesuai. Nama
+   kategori masih bawaan GitHub berbahasa Inggris; padanan
+   Indonesianya:
+
+   | Kategori (nama saat ini) | Artinya | Untuk apa |
+   | --- | --- | --- |
+   | Announcements | Pengumuman | Pengumuman pengelola; peserta membaca saja. |
+   | Q&A | Tanya Jawab | Pertanyaan yang mengharapkan jawaban terpilih. |
+   | Ideas | Ide | Usulan untuk komunitas/sekolah. |
+   | General | Diskusi Umum | Diskusi lain yang tidak masuk kategori lain. |
+   | Polls | Jajak Pendapat | Meminta pilihan/pendapat peserta. |
+   | Show and tell | Pamer Karya | Memamerkan karya sendiri (izin bila karya orang lain). |
+
+   Penggantian nama/deskripsi kategori ke Bahasa Indonesia dan
+   pilihan kategori yang dipertahankan menunggu keputusan pengelola;
+   sampai itu terjadi, pakai padanan di tabel ini. Form diskusi
+   berbahasa Indonesia dengan pengingat privasi tersedia untuk
+   Q&A, General, Ideas, dan Show and tell.
 3. Satu diskusi untuk satu topik. Tulis judul yang spesifik dan isi yang
    jelas: konteks, yang sudah dicoba, dan hasil yang diharapkan. Template
    diskusi (bila muncul) membantu mengisi bagian-bagian itu.
